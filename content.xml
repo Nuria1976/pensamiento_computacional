@@ -52,7 +52,7 @@
   </odeProperty>
   <odeProperty>
     <key>pp_modified</key>
-    <value>1798412939079</value>
+    <value>1798454437150</value>
   </odeProperty>
   <odeProperty>
     <key>pp_addExeLink</key>
@@ -314,19 +314,32 @@
             <div class="CSP-Info mb-3">
                 
             <dl>
-                <div class="inline"><dt><span title="Duración">Duración</span></dt><dd>05:00</dd></div>
-                <div class="inline"><dt><span title="Agrupamiento">Agrupamiento</span></dt><dd>Individual o en parejas</dd></div>
+                <div class="inline"><dt><span title=""></span></dt><dd></dd></div>
+                <div class="inline"><dt><span title=""></span></dt><dd></dd></div>
             </dl>
             </div>
             <div class="CSP-History mb-3" >
-                <p><strong>Reto</strong>: Organizar una cena para 6 amigos.</p>
-<p>Tienes que organizar una cena para 6 amigos. ¿Cómo descompondrías el problema en 4 tareas más pequeñas para no bloquearse?</p>
+                <table border="1" style="width: 100%; background-color: #c2e0f4; border-color: #34495e; float: left;">
+<tbody>
+<tr>
+<td style="width: 99.9231%;">
+<p><strong>Reto</strong>: Organizar una cena para 6 amigos.</p>
+<p>Tienes que organizar una cena para 6 amigos. ¿Cómo descompondrías el problema en 4 tareas más pequeñas para no bloquearse?<br /></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p><br /></p>
+<p></p>
             </div>
             <div class="CSP-Activities mb-3">
                 
                 <div class="CSP-ActivityDiv ">
                     <div class="CSP-Activity mb-3">
-                        <p>Escribe en tu cuaderno 4 subproblemas en los que dividirías la organización de esta cena para que sea fácil de abordar. Cuando termines, pulsa el botón para ver una posible solución.</p>
+                        <p><br /></p>
+<p><br /></p>
+<p>Escribe en tu cuaderno 4 subproblemas en los que dividirías la organización de esta cena para que sea fácil de abordar. Cuando termines, pulsa el botón para ver una posible solución.</p>
                     </div>
                     
                     <div class="iDevice_buttons feedback-button js-required">
@@ -345,7 +358,7 @@
     
 </div>
 ]]></htmlView>
-          <jsonProperties><![CDATA[{"id":"idevice-1798396380480-utscefnlp","typeGame":"Case study","history":"<p><strong>Reto</strong>: Organizar una cena para 6 amigos.</p>\n<p>Tienes que organizar una cena para 6 amigos. ¿Cómo descompondrías el problema en 4 tareas más pequeñas para no bloquearse?</p>","textInfoDurationInput":"05:00","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Individual o en parejas","textInfoParticipantsTextInput":"Agrupamiento","activities":[{"activity":"<p>Escribe en tu cuaderno 4 subproblemas en los que dividirías la organización de esta cena para que sea fácil de abordar. Cuando termines, pulsa el botón para ver una posible solución.</p>","feedback":"<p>(1) Elegir el menú y revisar alergias</p>\n<p>(2) Hacer la lista y comprar ingredientes</p>\n<p>(3) Cocinar los platos por orden</p>\n<p>(4) Poner la mesa y recoger</p>","buttonCaption":"Posible Solución"}]}]]></jsonProperties>
+          <jsonProperties><![CDATA[{"id":"idevice-1798396380480-utscefnlp","typeGame":"Case study","history":"<table border=\"1\" style=\"width: 100%; background-color: #c2e0f4; border-color: #34495e; float: left;\">\n<tbody>\n<tr>\n<td style=\"width: 99.9231%;\">\n<p><strong>Reto</strong>: Organizar una cena para 6 amigos.</p>\n<p>Tienes que organizar una cena para 6 amigos. ¿Cómo descompondrías el problema en 4 tareas más pequeñas para no bloquearse?<br /></p>\n</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p><br /></p>\n<p></p>","textInfoDurationInput":"","textInfoDurationTextInput":"","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"","activities":[{"activity":"<p><br /></p>\n<p><br /></p>\n<p>Escribe en tu cuaderno 4 subproblemas en los que dividirías la organización de esta cena para que sea fácil de abordar. Cuando termines, pulsa el botón para ver una posible solución.</p>","feedback":"<p>(1) Elegir el menú y revisar alergias</p>\n<p>(2) Hacer la lista y comprar ingredientes</p>\n<p>(3) Cocinar los platos por orden</p>\n<p>(4) Poner la mesa y recoger</p>","buttonCaption":"Posible Solución"}]}]]></jsonProperties>
           <odeComponentsOrder>1</odeComponentsOrder>
           <odeComponentsProperties>
             <odeComponentsProperty>
@@ -370,7 +383,7 @@
           <htmlView><![CDATA[<div class="exe-trueorfalse-container">
   
     <div class="game-evaluation-ids js-hidden" data-id="idevice-1798399143864-q1picwn6n" data-evaluationb="false" data-evaluationid=""></div>
-        <div class="TOFP-instructions"><p>Responde todas las preguntas del cuestionario.</p></div>
+        <div class="TOFP-instructions"><p><strong>Cuestionario</strong>.</p></div>
         <div class="TOFP-MainContainer" data-instance="idevice-1798399143864-q1picwn6n" id="tofPMainContainer-idevice-1798399143864-q1picwn6n">
             <div class="TOFP-GameContainer" id="tofPGameContainer-idevice-1798399143864-q1picwn6n">
                 <div class="TOFP-GameScoreBoard TOFP-EHidden">
@@ -398,7 +411,7 @@
         <div class="questionsMedia" style="display:none"></div>
 </div>
 ]]></htmlView>
-          <jsonProperties><![CDATA[{"id":"idevice-1798399143864-q1picwn6n","typeGame":"TrueOrFalse","eXeGameInstructions":"<p>Responde todas las preguntas del cuestionario.</p>","eXeIdeviceTextAfter":"","msgs":{"msgStartGame":"Pulsa aquí para empezar","msgTime":"Tiempo por pregunta","msgNoImage":"Pregunta sin imágenes","msgScoreScorm":"La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.","msgEndGameScore":"Comience la partida antes de guardar la puntuación.","msgOnlySaveScore":"¡Solo puede guardar la puntuación una vez!","msgOnlySave":"Solo puede guardar una vez","msgYouScore":"Su puntuación","msgAuthor":"Autoría","msgOnlySaveAuto":"Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.","msgSaveAuto":"Su puntuación se guardará automáticamente después de cada pregunta.","msgSeveralScore":"Puede guardar la puntuación tantas veces como quiera","msgYouLastScore":"La última puntuación guardada es","msgActityComply":"Ya ha realizado esta actividad.","msgPlaySeveralTimes":"Puede realizar esta actividad cuantas veces quiera","msgUncompletedActivity":"Actividad no completada","msgSuccessfulActivity":"Actividad superada. Puntuación: %s","msgUnsuccessfulActivity":"Actividad no superada. Puntuación: %s","msgPassScore":"Puntuación mínima necesaria para aprobar esta actividad: %s","msgTypeGame":"Verdadero o falso","msgFeedback":"Retroalimentación","msgSuggestion":"Sugerencia","msgSolution":"Solución","msgQuestion":"Pregunta","msgTrue":"Verdadero","msgFalse":"Falso","msgOk":"Correcto","msgKO":"Incorrecto","msgShow":"Mostrar","msgHide":"Ocultar","msgCheck":"Comprobar","msgReboot":"¡Prueba otra vez!","msgScore":"Puntuación","msgWeight":"Peso","msgNext":"Siguiente","msgPrevious":"Anterior","textButtonScorm":"Guardar la puntuación"},"questionsRandom":false,"percentageQuestions":100,"isTest":false,"time":0,"attemptsNumber":1,"questionsGame":[{"question":"<p>Descomponer un problema consiste en resolverlo todo de golpe sin dividirlo en partes.</p>","feedback":"<p>Al contrario: dividir un problema grande en tareas más pequeñas hace que sea mucho más fácil de abordar y depurar.</p>","suggestion":"","solution":0}],"isScorm":0,"textButtonScorm":"Guardar la puntuación","repeatActivity":true,"weighted":100,"evaluation":false,"evaluationID":"","passScoreMode":"global","passScoreCustom":5,"showSlider":false,"ideviceId":"idevice-1798399143864-q1picwn6n"}]]></jsonProperties>
+          <jsonProperties><![CDATA[{"id":"idevice-1798399143864-q1picwn6n","typeGame":"TrueOrFalse","eXeGameInstructions":"<p><strong>Cuestionario</strong>.</p>","eXeIdeviceTextAfter":"","msgs":{"msgStartGame":"Pulsa aquí para empezar","msgTime":"Tiempo por pregunta","msgNoImage":"Pregunta sin imágenes","msgScoreScorm":"La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.","msgEndGameScore":"Comience la partida antes de guardar la puntuación.","msgOnlySaveScore":"¡Solo puede guardar la puntuación una vez!","msgOnlySave":"Solo puede guardar una vez","msgYouScore":"Su puntuación","msgAuthor":"Autoría","msgOnlySaveAuto":"Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.","msgSaveAuto":"Su puntuación se guardará automáticamente después de cada pregunta.","msgSeveralScore":"Puede guardar la puntuación tantas veces como quiera","msgYouLastScore":"La última puntuación guardada es","msgActityComply":"Ya ha realizado esta actividad.","msgPlaySeveralTimes":"Puede realizar esta actividad cuantas veces quiera","msgUncompletedActivity":"Actividad no completada","msgSuccessfulActivity":"Actividad superada. Puntuación: %s","msgUnsuccessfulActivity":"Actividad no superada. Puntuación: %s","msgPassScore":"Puntuación mínima necesaria para aprobar esta actividad: %s","msgTypeGame":"Verdadero o falso","msgFeedback":"Retroalimentación","msgSuggestion":"Sugerencia","msgSolution":"Solución","msgQuestion":"Pregunta","msgTrue":"Verdadero","msgFalse":"Falso","msgOk":"Correcto","msgKO":"Incorrecto","msgShow":"Mostrar","msgHide":"Ocultar","msgCheck":"Comprobar","msgReboot":"¡Prueba otra vez!","msgScore":"Puntuación","msgWeight":"Peso","msgNext":"Siguiente","msgPrevious":"Anterior","textButtonScorm":"Guardar la puntuación"},"questionsRandom":false,"percentageQuestions":100,"isTest":false,"time":0,"attemptsNumber":1,"questionsGame":[{"question":"<p>Descomponer un problema consiste en resolverlo todo de golpe sin dividirlo en partes.</p>","feedback":"<p>Al contrario: dividir un problema grande en tareas más pequeñas hace que sea mucho más fácil de abordar y depurar.</p>","suggestion":"","solution":0}],"isScorm":0,"textButtonScorm":"Guardar la puntuación","repeatActivity":true,"weighted":100,"evaluation":false,"evaluationID":"","passScoreMode":"global","passScoreCustom":5,"showSlider":false,"ideviceId":"idevice-1798399143864-q1picwn6n"}]]></jsonProperties>
           <odeComponentsOrder>2</odeComponentsOrder>
           <odeComponentsProperties>
             <odeComponentsProperty>
@@ -458,8 +471,8 @@
     <odePagStructure>
       <odePageId>page-my65v6ak-d9nwhcxmc</odePageId>
       <odeBlockId>block-my68i1ue-ldlx9sdcc</odeBlockId>
-      <blockName></blockName>
-      <iconName></iconName>
+      <blockName>Reconocer patrones</blockName>
+      <iconName>asset://df359e5b-1fc5-eff1-cde1-1fa06b1fe7ef.png</iconName>
       <odePagStructureOrder>0</odePagStructureOrder>
       <odePagStructureProperties>
         <odePagStructureProperty>
@@ -490,12 +503,65 @@
           <odeIdeviceId>idevice-1798399285716-7b9ma3unn</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
           <htmlView><![CDATA[<div class="exe-text-template">
-    <ul>
-<li><strong>Reconocer patrones:</strong> buscar qué se repite o en qué se parecen distintos problemas para no inventar la rueda cada vez.</li>
-<li><strong>Abstracción:</strong> quedarse solo con lo importante e ignorar los detalles que no hacen falta para resolver el problema (como un mapa de metro: no dibuja las calles exactas, solo las líneas y paradas).</li>
-</ul>
+    <p>Buscar qué se repite o en qué se parecen distintos problemas para no inventar la rueda cada vez.</p>
 </div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"idevice-1798399285716-7b9ma3unn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li><strong>Reconocer patrones:</strong> buscar qué se repite o en qué se parecen distintos problemas para no inventar la rueda cada vez.</li>\n<li><strong>Abstracción:</strong> quedarse solo con lo importante e ignorar los detalles que no hacen falta para resolver el problema (como un mapa de metro: no dibuja las calles exactas, solo las líneas y paradas).</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1798399285716-7b9ma3unn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Buscar qué se repite o en qué se parecen distintos problemas para no inventar la rueda cada vez.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-my65v6ak-d9nwhcxmc</odePageId>
+      <odeBlockId>block-my769dor-oub26sj24</odeBlockId>
+      <blockName>Abstracción</blockName>
+      <iconName>asset://d651d2cb-9028-ec2f-7064-302ff4720a8a.png</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-my65v6ak-d9nwhcxmc</odePageId>
+          <odeBlockId>block-my769dor-oub26sj24</odeBlockId>
+          <odeIdeviceId>idevice-my769dos-q5tggwibk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Quedarse solo con lo importante e ignorar los detalles que no hacen falta para resolver el problema (como un mapa de metro: no dibuja las calles exactas, solo las líneas y paradas).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-my769dos-q5tggwibk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Quedarse solo con lo importante e ignorar los detalles que no hacen falta para resolver el problema (como un mapa de metro: no dibuja las calles exactas, solo las líneas y paradas).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
           <odeComponentsOrder>0</odeComponentsOrder>
           <odeComponentsProperties>
             <odeComponentsProperty>
@@ -514,8 +580,8 @@
         </odeComponent>
         <odeComponent>
           <odePageId>page-my65v6ak-d9nwhcxmc</odePageId>
-          <odeBlockId>block-my68i1ue-ldlx9sdcc</odeBlockId>
-          <odeIdeviceId>idevice-1798399387404-jk2sahvr9</odeIdeviceId>
+          <odeBlockId>block-my769dor-oub26sj24</odeBlockId>
+          <odeIdeviceId>idevice-my769dos-9qxd2nacg</odeIdeviceId>
           <odeIdeviceTypeName>casestudy</odeIdeviceTypeName>
           <htmlView><![CDATA[<div class="exe-casestudy-container">
   
@@ -550,8 +616,8 @@
     
 </div>
 ]]></htmlView>
-          <jsonProperties><![CDATA[{"id":"idevice-1798399387404-jk2sahvr9","typeGame":"Case study","history":"<p>Necesitas diseñar una app para recomendar qué ropa ponerse según el tiempo. ¿Qué dato deberías ignorar aplicando la abstracción?</p>","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","activities":[{"activity":"<p>a) La temperatura máxima y mínima.<br />b) Si va a llover o hacer viento.<br />c) El color de los ojos del usuario. <br />d) Si va a estar al aire libre o en interior.</p>","feedback":"<p><strong>La respuesta correcta es la c). </strong>¡Exacto! El color de ojos no influye en qué ropa elegir para el clima; abstraer es descartar datos irrelevantes.</p>","buttonCaption":"Solución"}]}]]></jsonProperties>
-          <odeComponentsOrder>1</odeComponentsOrder>
+          <jsonProperties><![CDATA[{"id":"idevice-my769dos-9qxd2nacg","typeGame":"Case study","history":"<p>Necesitas diseñar una app para recomendar qué ropa ponerse según el tiempo. ¿Qué dato deberías ignorar aplicando la abstracción?</p>","textInfoDurationInput":"","textInfoDurationTextInput":"","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"","activities":[{"activity":"<p>a) La temperatura máxima y mínima.<br />b) Si va a llover o hacer viento.<br />c) El color de los ojos del usuario. <br />d) Si va a estar al aire libre o en interior.</p>","feedback":"<p><strong>La respuesta correcta es la c). </strong>¡Exacto! El color de ojos no influye en qué ropa elegir para el clima; abstraer es descartar datos irrelevantes.</p>","buttonCaption":"Solución"}]}]]></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
           <odeComponentsProperties>
             <odeComponentsProperty>
               <key>visibility</key>
