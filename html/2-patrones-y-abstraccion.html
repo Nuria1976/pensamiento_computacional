@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-my65v6ak-d9nwhcxmc">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<title>2. Patrones y abstracción | Del problema al algoritmo</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../idevices/casestudy/casestudy.js"></script><link rel="stylesheet" href="../idevices/casestudy/casestudy.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><link rel="stylesheet" href="../theme/style.css">
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-my65v6ak-d9nwhcxmc" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li class="current-page-parent"> <a href="../index.html" class="main-node daddy">Inicio: ¿Pensamos como máquinas?</a>
+<ul class="other-section">
+<li> <a href="../html/1-descomposicion.html" class="no-ch">1. Descomposición</a>
+</li>
+<li class="active"> <a href="../html/2-patrones-y-abstraccion.html" class="active no-ch">2. Patrones y abstracción</a>
+</li>
+<li> <a href="../html/3-del-problema-al-algoritmo.html" class="no-ch">3. Del problema al algoritmo</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/reto-final-y-autoevaluacion.html" class="no-ch">Reto final y autoevaluación</a>
+</li>
+</ul>
+</nav><main id="page-my65v6ak-d9nwhcxmc" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Del problema al algoritmo</p></div>
+<div class="page-header"><h1 class="page-title">2. Patrones y abstracción</h1></div>
+</header><div id="page-content-page-my65v6ak-d9nwhcxmc" class="page-content">
+<article id="block-my68i1ue-ldlx9sdcc" class="box no-header">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1798399285716-7b9ma3unn" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1798399285716-7b9ma3unn&quot;}">
+<div class="exe-text-template">
+    <ul>
+<li><strong>Reconocer patrones:</strong> buscar qué se repite o en qué se parecen distintos problemas para no inventar la rueda cada vez.</li>
+<li><strong>Abstracción:</strong> quedarse solo con lo importante e ignorar los detalles que no hacen falta para resolver el problema (como un mapa de metro: no dibuja las calles exactas, solo las líneas y paradas).</li>
+</ul>
+</div>
+</div><div id="idevice-1798399387404-jk2sahvr9" class="idevice_node casestudy" data-idevice-path="../idevices/casestudy/" data-idevice-type="casestudy" data-idevice-component-type="json" data-idevice-json-data="{&quot;id&quot;:&quot;idevice-1798399387404-jk2sahvr9&quot;,&quot;typeGame&quot;:&quot;Case study&quot;,&quot;history&quot;:&quot;&lt;p&gt;Necesitas diseñar una app para recomendar qué ropa ponerse según el tiempo. ¿Qué dato deberías ignorar aplicando la abstracción?&lt;/p&gt;&quot;,&quot;textInfoDurationInput&quot;:&quot;&quot;,&quot;textInfoDurationTextInput&quot;:&quot;Duración&quot;,&quot;textInfoParticipantsInput&quot;:&quot;&quot;,&quot;textInfoParticipantsTextInput&quot;:&quot;Agrupamiento&quot;,&quot;activities&quot;:[{&quot;activity&quot;:&quot;&lt;p&gt;a) La temperatura máxima y mínima.&lt;br /&gt;b) Si va a llover o hacer viento.&lt;br /&gt;c) El color de los ojos del usuario. &lt;br /&gt;d) Si va a estar al aire libre o en interior.&lt;/p&gt;&quot;,&quot;feedback&quot;:&quot;&lt;p&gt;&lt;strong&gt;La respuesta correcta es la c). &lt;/strong&gt;¡Exacto! El color de ojos no influye en qué ropa elegir para el clima; abstraer es descartar datos irrelevantes.&lt;/p&gt;&quot;,&quot;buttonCaption&quot;:&quot;Solución&quot;}]}" data-idevice-template="casestudy.html">
+<div class="exe-casestudy-container">
+  
+        <div class="caseStudyContent">            
+            <div class="CSP-Info mb-3">
+                
+            <dl>
+                <div class="inline"><dt><span title=""></span></dt><dd></dd></div>
+                <div class="inline"><dt><span title=""></span></dt><dd></dd></div>
+            </dl>
+            </div>
+            <div class="CSP-History mb-3" >
+                <p>Necesitas diseñar una app para recomendar qué ropa ponerse según el tiempo. ¿Qué dato deberías ignorar aplicando la abstracción?</p>
+            </div>
+            <div class="CSP-Activities mb-3">
+                
+                <div class="CSP-ActivityDiv ">
+                    <div class="CSP-Activity mb-3">
+                        <p>a) La temperatura máxima y mínima.<br />b) Si va a llover o hacer viento.<br />c) El color de los ojos del usuario. <br />d) Si va a estar al aire libre o en interior.</p>
+                    </div>
+                    
+                    <div class="iDevice_buttons feedback-button js-required">
+                        <input type="button" class="CSP-FeedbackBtn feedbacktooglebutton" value="Solución">
+                    </div>
+                    <div class="CSP-FeedbackText feedback js-feedback js-hidden" style="display: none;">
+                        <p><strong>La respuesta correcta es la c). </strong>¡Exacto! El color de ojos no influye en qué ropa elegir para el clima; abstraer es descartar datos irrelevantes.</p>
+                    </div>
+                </div>
+            
+            </div>
+        </div>
+    
+</div>
+
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/1-descomposicion.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/3-del-problema-al-algoritmo.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc cc-by-sa"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">Creative Commons: Reconocimiento - compartir igual 4.0</a></p>
+</div>
+</div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>
